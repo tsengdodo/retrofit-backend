@@ -1,5 +1,7 @@
 package com.example.api.service;
 
+import com.example.common.model.ResourceDto;
+
 public interface DemoService {
-    public String getResource();
+    public ResourceDto getResource(String id);
 }

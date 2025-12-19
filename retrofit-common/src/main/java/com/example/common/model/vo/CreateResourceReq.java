@@ -10,7 +10,6 @@ import lombok.NoArgsConstructor;
 @NoArgsConstructor
 @AllArgsConstructor
 public class CreateResourceReq {
-    private int id;
     private int userId;
     private String title;
     private String body;

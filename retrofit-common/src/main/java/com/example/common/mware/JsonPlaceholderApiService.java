@@ -2,14 +2,15 @@ package com.example.common.mware;
 
 import com.example.common.model.vo.CreateResourceReq;
 import com.example.common.model.vo.ResourceVo;
+import org.springframework.web.bind.annotation.PathVariable;
 import retrofit2.Call;
 import retrofit2.http.*;
 
 import java.util.List;
 
 public interface JsonPlaceholderApiService {
-    @GET("posts/{id}")
-    Call<ResourceVo> getResource(@Path("id") String id);
+    @GET
+    Call<ResourceVo> getResource(@Url String url);
 
     @GET
     Call<List<ResourceVo>> getResources(@Url String url);
